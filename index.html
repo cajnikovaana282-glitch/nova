@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova — Гостиница в Самаре | Премиальный отдых</title>
+    <meta name="description" content="Гостиница Nova в Самаре — уютные номера, завтрак «шведский стол», бесплатный Wi-Fi, парковка. Улица Скляренко, 48А. От 2000 ₽ за ночь.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#hero" class="logo">
+                <span class="logo__icon">N</span>
+                <span class="logo__text">Nova</span>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#about" class="nav__link">Об отеле</a></li>
+                    <li><a href="#rooms" class="nav__link">Номера</a></li>
+                    <li><a href="#amenities" class="nav__link">Удобства</a></li>
+                    <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <a href="#booking" class="btn btn--gold btn--header">Забронировать</a>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="hero__bg" style="background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=2070&auto=format&fit=crop');"></div>
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+            <p class="hero__subtitle reveal fade-up">Гостиница в Самаре · 4 звезды · с 2018 года</p>
+            <h1 class="hero__title reveal fade-up delay-1">Добро пожаловать<br>в <span class="hero__title-accent">Nova</span></h1>
+            <p class="hero__desc reveal fade-up delay-2">
+                Тихий район, уютные номера, внимательный персонал и вкусные завтраки.<br>
+                Всё, что нужно для комфортного отдыха и деловых поездок.
+            </p>
+            <div class="hero__actions reveal fade-up delay-3">
+                <a href="#booking" class="btn btn--gold btn--large">Забронировать номер</a>
+                <a href="#rooms" class="btn btn--outline btn--large">Смотреть номера</a>
+            </div>
+            <div class="hero__stats reveal fade-up delay-4">
+                <div class="hero__stat">
+                    <span class="hero__stat-num" data-counter="19">0</span>
+                    <span class="hero__stat-label">номеров</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-num" data-counter="2018">0</span>
+                    <span class="hero__stat-label">год постройки</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-num">от 2000 ₽</span>
+                    <span class="hero__stat-label">за ночь</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-num">24/7</span>
+                    <span class="hero__stat-label">стойка регистрации</span>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="hero__scroll">
+            <span class="hero__scroll-line"></span>
+            <span class="hero__scroll-text">Листайте вниз</span>
+        </a>
+    </section>
+
+    <!-- ===== КАЛЛИГРАФИЧЕСКИЙ ТЕКСТ (РИСУЕТСЯ ПРИ СКРОЛЕ) ===== -->
+    <section class="section drawing-section">
+        <div class="container">
+            <h2 class="drawing-text" id="drawingText">Nova</h2>
+            <p class="drawing-subtext">Гостиница, где каждая деталь продумана</p>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section__header reveal fade-up">
+                <span class="section__tag">О гостинице</span>
+                <h2 class="section__title">Тишина, комфорт и<br>внимание к деталям</h2>
+            </div>
+            <div class="about__grid">
+                <div class="about__text reveal fade-up delay-1">
+                    <p class="about__lead">
+                        Гостиница <strong>Nova</strong> расположена в тихом районе Самары — рядом с остановками общественного транспорта и набережной. До центра города — менее 5 км.
+                    </p>
+                    <p class="about__desc">
+                        В каждом номере есть всё необходимое для комфортного проживания: кондиционер, холодильник, фен, халат, тапочки, зубные щётки и паста, телевизор, чай и кофе. Ежедневная уборка, обслуживание номеров и ускоренная регистрация заезда и отъезда — мы сделали всё, чтобы ваше пребывание было безупречным.
+                    </p>
+                    <ul class="about__list">
+                        <li><i class="fa-solid fa-check"></i> Завтрак «шведский стол» включён в стоимость</li>
+                        <li><i class="fa-solid fa-check"></i> Бесплатный Wi-Fi на всей территории отеля</li>
+                        <li><i class="fa-solid fa-check"></i> Бесплатная парковка для гостей</li>
+                        <li><i class="fa-solid fa-check"></i> Круглосуточная стойка регистрации</li>
+                        <li><i class="fa-solid fa-check"></i> Оплата картой, наличными, переводом</li>
+                    </ul>
+                </div>
+                <div class="about__image reveal fade-up delay-2">
+                   <img src="https://i.ibb.co/XZkLLXhp/2026-08-15-214758.png" alt="Лобби гостиницы Nova">
+                    <div class="about__image-badge">
+                        <span class="about__badge-num">4★</span>
+                        <span class="about__badge-text">уровень<br>сервиса</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ROOMS ===== -->
+    <section class="section section--alt rooms" id="rooms">
+        <div class="container">
+            <div class="section__header reveal fade-up">
+                <span class="section__tag">Номера</span>
+                <h2 class="section__title">Выберите свой идеальный номер</h2>
+                <p class="section__subtitle">Каждый номер оснащён всем необходимым: кондиционер, санузел, холодильник, фен, халат, тапочки, телевизор.</p>
+            </div>
+            <div class="rooms__grid">
+                <!-- Стандарт -->
+                <article class="room-card reveal fade-up delay-1">
+                    <div class="room-card__image">
+                        <img src="https://i.ibb.co/p6PLMzbh/image.png" alt="Стандартный номер Nova">
+                        <span class="room-card__price">от 2 000 ₽<small>/ночь</small></span>
+                    </div>
+                    <div class="room-card__body">
+                        <h3 class="room-card__title">Стандарт</h3>
+                        <p class="room-card__desc">Двухместный номер с одной кроватью и собственной ванной комнатой. Уютный и функциональный — идеален для коротких поездок.</p>
+                        <ul class="room-card__features">
+                            <li><i class="fa-solid fa-bed"></i> 1 двуспальная кровать</li>
+                            <li><i class="fa-solid fa-snowflake"></i> Кондиционер</li>
+                            <li><i class="fa-solid fa-shower"></i> Санузел в номере</li>
+                            <li><i class="fa-solid fa-tv"></i> Телевизор</li>
+                            <li><i class="fa-solid fa-wifi"></i> Wi-Fi</li>
+                            <li><i class="fa-solid fa-mug-hot"></i> Чай/кофе</li>
+                        </ul>
+                        <a href="#booking" class="btn btn--outline btn--block">Забронировать</a>
+                    </div>
+                </article>
+                <!-- Полулюкс -->
+                <article class="room-card room-card--featured reveal fade-up delay-2">
+                    <span class="room-card__badge">Популярный</span>
+                    <div class="room-card__image">
+                        <img src="https://i.ibb.co/HLtQh6DM/image.png" alt="Полулюкс Nova">
+                        <span class="room-card__price">от 2 600 ₽<small>/ночь</small></span>
+                    </div>
+                    <div class="room-card__body">
+                        <h3 class="room-card__title">Полулюкс</h3>
+                        <p class="room-card__desc">Улучшенный двухместный номер с просторной планировкой, уютной зоной отдыха и всеми удобствами премиального уровня.</p>
+                        <ul class="room-card__features">
+                            <li><i class="fa-solid fa-bed"></i> 1 двуспальная кровать</li>
+                            <li><i class="fa-solid fa-couch"></i> Зона отдыха</li>
+                            <li><i class="fa-solid fa-snowflake"></i> Кондиционер</li>
+                            <li><i class="fa-solid fa-bath"></i> Ванная комната</li>
+                            <li><i class="fa-solid fa-tv"></i> Телевизор</li>
+                            <li><i class="fa-solid fa-robot"></i> Микроволновка + чайник</li>
+                        </ul>
+                        <a href="#booking" class="btn btn--gold btn--block">Забронировать</a>
+                    </div>
+                </article>
+                <!-- Люкс -->
+                <article class="room-card reveal fade-up delay-3">
+                    <div class="room-card__image">
+                        <img src="https://i.ibb.co/1G3Nw7YN/image.png" alt="Люкс Nova">
+                        <span class="room-card__price">от 3 500 ₽<small>/ночь</small></span>
+                    </div>
+                    <div class="room-card__body">
+                        <h3 class="room-card__title">Люкс</h3>
+                        <p class="room-card__desc">Просторный двухкомнатный номер с отдельной гостиной зоной. Идеален для семейных поездок и длительного проживания.</p>
+                        <ul class="room-card__features">
+                            <li><i class="fa-solid fa-door-open"></i> 2 комнаты</li>
+                            <li><i class="fa-solid fa-bed"></i> Двуспальная кровать</li>
+                            <li><i class="fa-solid fa-couch"></i> Гостиная с диваном</li>
+                            <li><i class="fa-solid fa-bath"></i> Ванная комната</li>
+                            <li><i class="fa-solid fa-robot"></i> Микроволновка + чайник</li>
+                            <li><i class="fa-solid fa-wine-glass"></i> Мини-бар</li>
+                        </ul>
+                        <a href="#booking" class="btn btn--outline btn--block">Забронировать</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== AMENITIES ===== -->
+    <section class="section amenities" id="amenities">
+        <div class="container">
+            <div class="section__header reveal fade-up">
+                <span class="section__tag">Удобства и услуги</span>
+                <h2 class="section__title">Всё для вашего комфорта</h2>
+            </div>
+            <div class="amenities__grid">
+                <div class="amenity reveal fade-up delay-1">
+                    <div class="amenity__icon"><i class="fa-solid fa-utensils"></i></div>
+                    <h3 class="amenity__title">Завтрак «шведский стол»</h3>
+                    <p class="amenity__desc">Включён в стоимость номера. Каши, яичница, сыры, колбасы, выпечка, кофе, чай, соки.</p>
+                </div>
+                <div class="amenity reveal fade-up delay-2">
+                    <div class="amenity__icon"><i class="fa-solid fa-wifi"></i></div>
+                    <h3 class="amenity__title">Бесплатный Wi-Fi</h3>
+                    <p class="amenity__desc">Доступ в интернет в номерах и на всей территории отеля — всегда на связи.</p>
+                </div>
+                <div class="amenity reveal fade-up delay-3">
+                    <div class="amenity__icon"><i class="fa-solid fa-square-parking"></i></div>
+                    <h3 class="amenity__title">Бесплатная парковка</h3>
+                    <p class="amenity__desc">Просторная парковка для гостей отеля — приезжайте на автомобиле без забот.</p>
+                </div>
+                <div class="amenity reveal fade-up delay-1">
+                    <div class="amenity__icon"><i class="fa-solid fa-taxi"></i></div>
+                    <h3 class="amenity__title">Трансфер</h3>
+                    <p class="amenity__desc">Платный трансфер до/от аэропорта, ж/д вокзала и автовокзала. Вызов такси на стойке.</p>
+                </div>
+                <div class="amenity reveal fade-up delay-2">
+                    <div class="amenity__icon"><i class="fa-solid fa-bag-shopping"></i></div>
+                    <h3 class="amenity__title">Камера хранения</h3>
+                    <p class="amenity__desc">Бесплатная камера хранения багажа — удобно, если вы прибыли рано или уезжаете поздно.</p>
+                </div>
+                <div class="amenity reveal fade-up delay-3">
+                    <div class="amenity__icon"><i class="fa-solid fa-shirt"></i></div>
+                    <h3 class="amenity__title">Прачечная</h3>
+                    <p class="amenity__desc">Услуги стирки и глажки — всегда свежая одежда даже в длительных поездках.</p>
+                </div>
+                <div class="amenity reveal fade-up delay-1">
+                    <div class="amenity__icon"><i class="fa-solid fa-vault"></i></div>
+                    <h3 class="amenity__title">Сейф</h3>
+                    <p class="amenity__desc">Индивидуальные сейфы в номерах и у администратора — ваши ценности под защитой.</p>
+                </div>
+                <div class="amenity reveal fade-up delay-2">
+                    <div class="amenity__icon"><i class="fa-solid fa-clock"></i></div>
+                    <h3 class="amenity__title">Круглосуточная стойка</h3>
+                    <p class="amenity__desc">Стойка регистрации работает 24/7. Ускоренная регистрация заезда и отъезда.</p>
+                </div>
+                <div class="amenity reveal fade-up delay-3">
+                    <div class="amenity__icon"><i class="fa-solid fa-snowflake"></i></div>
+                    <h3 class="amenity__title">Кондиционер</h3>
+                    <p class="amenity__desc">Во всех номерах установлены кондиционеры — комфортная температура в любое время года.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <!-- ===== GALLERY ===== -->
+<section class="section section--alt gallery" id="gallery">
+    <div class="container">
+        <div class="section__header reveal fade-up">
+            <span class="section__tag">Галерея</span>
+            <h2 class="section__title">Атмосфера Nova</h2>
+        </div>
+        <div class="gallery__grid">
+            <div class="gallery__item gallery__item--large reveal zoom-in delay-1">
+                <img src="https://i.ibb.co/d081v6cm/image.png" alt="Гостиничный номер Nova">
+            </div>
+            <div class="gallery__item reveal zoom-in delay-2">
+                <img src="https://i.ibb.co/4wrMpd3x/image.png" alt="Ванная комната Nova">
+            </div>
+            <div class="gallery__item reveal zoom-in delay-3">
+                <img src="https://i.ibb.co/hRDkBR93/image.png" alt="Спальня Nova">
+            </div>
+            <div class="gallery__item reveal zoom-in delay-2">
+                <img src="https://i.ibb.co/1gvx0N9/image.png" alt="Интерьер Nova">
+            </div>
+            <div class="gallery__item reveal zoom-in delay-1">
+                <img src="https://i.ibb.co/6Ry1Srp7/image.png" alt="Номер Nova">
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="section reviews" id="reviews">
+        <div class="container">
+            <div class="section__header reveal fade-up">
+                <span class="section__tag">Отзывы гостей</span>
+                <h2 class="section__title">Что говорят наши гости</h2>
+                <p class="section__subtitle">Нам дорог каждый гость, и мы рады, что они возвращаются.</p>
+            </div>
+            <div class="reviews__grid">
+                <div class="review-card reveal fade-up delay-1">
+                    <div class="review-card__stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-card__text">«За 2500 рублей — это бомба! Чисто, уютно, завтрак отличный. Персонал приветливый. Расположение удобное — рядом остановки и набережная».</p>
+                    <div class="review-card__author">
+                        <span class="review-card__avatar">У</span>
+                        <div>
+                            <strong>#ulsker</strong>
+                            <span>Знаток города 11 уровня</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal fade-up delay-2">
+                    <div class="review-card__stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-card__text">«Нас приветливо встретили, хотя приехали поздно. Номер чистый, просторный. Утром завтрак — приятно удивил: горячее, выпечка, кофе. Всё свежее и вкусное».</p>
+                    <div class="review-card__author">
+                        <span class="review-card__avatar">Е</span>
+                        <div>
+                            <strong>Елена Б.</strong>
+                            <span>Знаток города 5 уровня</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal fade-up delay-3">
+                    <div class="review-card__stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-card__text">«Хорошее расположение, приятный персонал, чисто. Сытный завтрак включён в стоимость. Персонал отзывчивый и внимательный. Рекомендую!».</p>
+                    <div class="review-card__author">
+                        <span class="review-card__avatar">Л</span>
+                        <div>
+                            <strong>Лена Л.</strong>
+                            <span>Знаток города 4 уровня</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal fade-up delay-1">
+                    <div class="review-card__stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-card__text">«Отель за свою цену и с завтраками — отличный. В комнатах чисто, уютно, тепло. Есть все принадлежности для душа, тапочки одноразовые. Завтраки отличные».</p>
+                    <div class="review-card__author">
+                        <span class="review-card__avatar">Т</span>
+                        <div>
+                            <strong>Татьяна К.</strong>
+                            <span>Знаток города 8 уровня</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal fade-up delay-2">
+                    <div class="review-card__stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-card__text">«Удобное расположение гостиницы, чисто и уютно, есть всё необходимое. Вкусные и сытные завтраки. Персонал вежливый и внимательный. Спасибо Дарье!».</p>
+                    <div class="review-card__author">
+                        <span class="review-card__avatar">М</span>
+                        <div>
+                            <strong>Мария Г.</strong>
+                            <span>Знаток города 4 уровня</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal fade-up delay-3">
+                    <div class="review-card__stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-card__text">«Очень понравился отель! Чисто, уютно, тихо, вкусный сытный завтрак, прекрасный администратор. Набережная, магазины, аптеки в шаговой доступности».</p>
+                    <div class="review-card__author">
+                        <span class="review-card__avatar">С</span>
+                        <div>
+                            <strong>Сергей Ш.</strong>
+                            <span>Знаток города 4 уровня</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal fade-up delay-1">
+                    <div class="review-card__stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-card__text">«Замечательный отель! Очень чисто, уютно и красиво. Удобное расположение, хороший сервис. Отличные и вкусные завтраки. В номере есть всё необходимое».</p>
+                    <div class="review-card__author">
+                        <span class="review-card__avatar">Н</span>
+                        <div>
+                            <strong>Никита Х.</strong>
+                            <span>Знаток города 8 уровня</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal fade-up delay-2">
+                    <div class="review-card__stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-card__text">«Чистые номера, удобное расположение и приветливый персонал. Очень понравилось! Хороший вариант для командировки или путешествия. Рекомендую!».</p>
+                    <div class="review-card__author">
+                        <span class="review-card__avatar">А</span>
+                        <div>
+                            <strong>Антон К.</strong>
+                            <span>Знаток города 3 уровня</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal fade-up delay-3">
+                    <div class="review-card__stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-card__text">«Этот отель — открытие! Чисто, бельё и полотенца в отличном состоянии. Персонал вежлив, администратор выше всяких похвал. Рекомендую!».</p>
+                    <div class="review-card__author">
+                        <span class="review-card__avatar">Д</span>
+                        <div>
+                            <strong>Даша К.</strong>
+                            <span>Знаток города 4 уровня</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MAP & CONTACTS ===== -->
+    <section class="section section--alt contacts" id="contacts">
+        <div class="container">
+            <div class="section__header reveal fade-up">
+                <span class="section__tag">Контакты</span>
+                <h2 class="section__title">Как нас найти</h2>
+            </div>
+            <div class="contacts__grid">
+                <div class="contacts__info reveal fade-up delay-1">
+                    <div class="contacts__item">
+                        <div class="contacts__icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h3>Адрес</h3>
+                            <p>г. Самара, улица Скляренко, 48А<br>Индекс: 443086</p>
+                        </div>
+                    </div>
+                    <div class="contacts__item">
+                        <div class="contacts__icon"><i class="fa-solid fa-clock"></i></div>
+                        <div>
+                            <h3>Режим работы</h3>
+                            <p>Круглосуточно, 24/7<br>Заезд: 14:00 · Выезд: 12:00</p>
+                        </div>
+                    </div>
+                    <div class="contacts__item">
+                        <div class="contacts__icon"><i class="fa-solid fa-car"></i></div>
+                        <div>
+                            <h3>Парковка</h3>
+                            <p>Бесплатная парковка для гостей отеля</p>
+                        </div>
+                    </div>
+                    <div class="contacts__item">
+                        <div class="contacts__icon"><i class="fa-solid fa-train"></i></div>
+                        <div>
+                            <h3>Транспорт</h3>
+                            <p>Остановки общественного транспорта — в 2 минутах ходьбы.<br>До центра — менее 5 км.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contacts__map reveal fade-up delay-2">
+                    <iframe
+                    src="https://yandex.ru/map-widget/v1/?ll=50.163147%2C53.217883&z=17&pt=50.163147,53.217883,pm2rdm&l=map"
+                    width="100%"
+                    height="450"
+                    style="border:0; border-radius: 16px;"
+                    allowfullscreen
+                    loading="lazy"
+                    title="Гостиница Nova на карте Самары">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== BOOKING FORM ===== -->
+<section class="section booking" id="booking">
+    <div class="container">
+        <div class="section__header reveal fade-up">
+            <span class="section__tag">Бронирование</span>
+            <h2 class="section__title">Забронируйте номер</h2>
+            <p class="section__subtitle">Оставьте заявку — мы свяжемся с вами для подтверждения бронирования.</p>
+        </div>
+        <div class="booking__wrapper reveal fade-up delay-1">
+            <form class="booking__form" id="bookingForm" novalidate>
+                <div class="booking__row">
+                    <div class="booking__field">
+                        <label for="name">Ваше имя *</label>
+                        <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                        <span class="booking__error" id="nameError">Пожалуйста, укажите имя</span>
+                    </div>
+                    <div class="booking__field">
+                        <label for="phone">Телефон *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                        <span class="booking__error" id="phoneError">Пожалуйста, укажите телефон</span>
+                    </div>
+                </div>
+                <div class="booking__row">
+                    <div class="booking__field">
+                        <label for="checkin">Дата заезда *</label>
+                        <input type="date" id="checkin" name="checkin" required>
+                        <span class="booking__error" id="checkinError">Выберите дату заезда</span>
+                    </div>
+                    <div class="booking__field">
+                        <label for="checkout">Дата выезда *</label>
+                        <input type="date" id="checkout" name="checkout" required>
+                        <span class="booking__error" id="checkoutError">Выберите дату выезда</span>
+                    </div>
+                </div>
+                <div class="booking__row">
+                    <div class="booking__field">
+                        <label for="roomType">Тип номера *</label>
+                        <select id="roomType" name="roomType" required>
+                            <option value="" disabled selected>Выберите номер</option>
+                            <option value="standard">Стандарт — от 2 000 ₽/ночь</option>
+                            <option value="semilux">Полулюкс — от 2 600 ₽/ночь</option>
+                            <option value="lux">Люкс — от 3 500 ₽/ночь</option>
+                        </select>
+                        <span class="booking__error" id="roomTypeError">Выберите тип номера</span>
+                    </div>
+                    <div class="booking__field">
+                        <label for="guests">Количество гостей *</label>
+                        <select id="guests" name="guests" required>
+                            <option value="" disabled selected>Выберите</option>
+                            <option value="1">1 гость</option>
+                            <option value="2">2 гостя</option>
+                            <option value="3">3 гостя</option>
+                            <option value="4">4 гостя</option>
+                        </select>
+                        <span class="booking__error" id="guestsError">Укажите количество гостей</span>
+                    </div>
+                </div>
+                <div class="booking__field">
+                    <label for="comments">Комментарий</label>
+                    <textarea id="comments" name="comments" rows="3" placeholder="Пожелания, особые просьбы..."></textarea>
+                </div>
+                <button type="submit" class="btn btn--gold btn--large btn--block">Отправить заявку</button>
+                <p class="booking__note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+            </form>
+            <div class="booking__success" id="bookingSuccess">
+                <div class="booking__success-icon"><i class="fa-solid fa-check"></i></div>
+                <h3>Заявка отправлена!</h3>
+                <p>Спасибо! Мы свяжемся с вами в ближайшее время для подтверждения бронирования.</p>
+                <button class="btn btn--outline" id="bookingReset">Отправить ещё одну заявку</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer__grid">
+            <div class="footer__brand">
+                <a href="#hero" class="logo logo--footer">
+                    <span class="logo__icon">N</span>
+                    <span class="logo__text">Nova</span>
+                </a>
+                <p class="footer__desc">Уютная гостиница в тихом районе Самары. 19 комфортных номеров, завтраки, бесплатный Wi-Fi и парковка.</p>
+                <div class="footer__socials">
+                    <a href="#" aria-label="ВКонтакте"><i class="fa-brands fa-vk"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="#about">Об отеле</a></li>
+                    <li><a href="#rooms">Номера</a></li>
+                    <li><a href="#amenities">Удобства</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> г. Самара, ул. Скляренко, 48А</li>
+                    <li><i class="fa-solid fa-clock"></i> Круглосуточно</li>
+                    <li><i class="fa-solid fa-phone"></i> +7 (846) 207-52-01</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@nova-hotel.ru</li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Информация</h4>
+                <ul>
+                    <li><a href="#">Политика конфиденциальности</a></li>
+                    <li><a href="#">Условия бронирования</a></li>
+                    <li><a href="#">Правила проживания</a></li>
+                </ul>
+                <p class="footer__rating">Оценка гостей: <strong>4.5 / 5</strong> ★</p>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2026 Гостиница Nova. Все права защищены.</p>
+            <p>Самара · улица Скляренко, 48А</p>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
